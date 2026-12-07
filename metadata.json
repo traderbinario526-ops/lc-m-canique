@@ -1,0 +1,6 @@
+{
+  "name": "LC MÉCANIQUE — Garage Automobile & Vitres Teintées",
+  "description": "LC MÉCANIQUE : garage mécanique automobile multi-marques en France. Mécanicien expert, diagnostic auto, vitres teintées homologuées, révision, freinage et pneus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
